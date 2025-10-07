@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "log-service"
+version = "0.1.0"
+description = ""
+authors = ["KJD <125159447+Thrylos77@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+fastapi = "^0.118.0"
+python-dotenv = "^1.1.1"
+httpx = "^0.28.1"
+sqlmodel = "^0.0.25"
+loguru = "^0.7.3"
+uvicorn = "^0.37.0"
+alembic = "^1.16.5"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+black = "^25.9.0"
+isort = "^6.1.0"
+flake8 = "^7.3.0"
+mypy = "^1.18.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
